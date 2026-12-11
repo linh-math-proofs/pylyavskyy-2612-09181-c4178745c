@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "A Counterexample to Kazhdan–Lusztig Minimality for Positive Bases in S_10"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Conjecture 6.2 (Minimality of the KL basis) of Pavlo Pylyavskyy (arXiv:2612.09181) asserts that for every positive basis (B_u) of R[S_n] and every w in S_n, the difference B_w - C_w is a nonnegative linear combination of the q = 1 Kazhdan–Lusztig elements C_v with v < w. We disprove this conjecture in S_10. Let ^2C = (A_u) denote the q = 1 specialization of the 2-canonical basis of Jensen and Williamson, written in the Kazhdan–Lusztig basis as A_u = C_u + sum_y < u X_y,u C_y with X_y,u = ^2m_y,u(1) >= 0. At the involutions v = 54321a9876 = w_0(S_5 x S_5) (length 20) and w = 89a4567123 (length 33, v < w, writing a for 10), setting A'_u = A_u for u != w and A'_w = A_w - (X_v,w + delta) C_v yields a positive basis A'(delta) of R[S_10] for every delta in (0, 3/2] (integral at delta = 1) with [C_v](A'_w - C_w) = -delta < 0. The proof combines a hand-proved reduction across all 18 generators and star-transport evaluation of the 2-canonical cushion X_s_5 v, w = 1 (via parabolic coset invariance and the S_8 Kashiwara–Saito cluster) with exact-integer verification of Kazhdan–Lusztig polynomials and four finite Bruhat-interval scans."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/pylyavskyy-2612-09181-c4178745c"
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25033802"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25033802"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "positive bases"
+  - "Kazhdan-Lusztig basis"
+  - "p-canonical basis"
+  - "symmetric group algebra"
+  - "star operations"
+  - "counterexample"
+references:
+  - type: article
+    title: "Positive bases of the symmetric group algebra"
+    authors:
+      - given-names: "Pavlo"
+        family-names: "Pylyavskyy"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2612.09181"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2612.09181"
